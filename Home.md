@@ -6,9 +6,10 @@ Screenshots
 ===========
 [[in_tray.png|alt=Running in the tray with HighContrast theme]]  
 Running in the tray with HighContrast theme
-
+---
 [[popup.png|alt=Left click popup]]  
 Left click popup
-
+---
 [[prefs.png|alt=Preferences window]]  
 Preferences window
+---
