@@ -17,6 +17,8 @@ PNMixer is a fork of [OBMixer](http://jpegserv.com/?page_id=282) with a number o
 	- amount to adjust per scoll
 	- middle click action
 
+There is an [Arch Package](http://aur.archlinux.org/packages.php?ID=48899)
+
 Screenshots
 ===========
 ***
