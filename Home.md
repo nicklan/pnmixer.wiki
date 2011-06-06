@@ -11,6 +11,7 @@ PNMixer integrates nicely into desktop environments that don't have a panel and 
 PNMixer is a fork of [OBMixer](http://jpegserv.com/?page_id=282) with a number of additions.  These include:
 
 - Volume adjustment with the scroll wheel
+- Select which ALSA device and channel to use (added in version 0.3)
 - Textual display of volume level in popup window
 - Continuous volume adjustment when dragging the slider (not just when you let go)
 - Use system icon theme for icons and use mute/low/medium/high
@@ -23,7 +24,15 @@ PNMixer is a fork of [OBMixer](http://jpegserv.com/?page_id=282) with a number o
 	- amount to adjust per scroll
 	- middle click action
 
-Latest version is [here](https://github.com/downloads/nicklan/pnmixer/pnmixer-0.2.tar.gz)
+Latest version is [here](https://github.com/downloads/nicklan/pnmixer/pnmixer-0.3.tar.gz)
+
+This version has the following new features/fixes:
+
+- Selecting which ALSA device and channel to use
+- If the volume is changed by another program, PNMixer notices and updates its display
+- Volume is now adjusted properly for cards/channels that have fewer than 100 volume increments.  In this case each mouse scroll might adjust a bit more or less than the set mouse scroll step.
+- Translations are now supported.
+- A German translation is included.  If you want to contribute a translation, please contact me.
 
 There is also an [AUR Package](http://aur.archlinux.org/packages.php?ID=48899) for Arch
 
