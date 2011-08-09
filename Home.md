@@ -1,7 +1,8 @@
 PNMixer
 =======
 PNMixer is system tray sound mixer.  Running with the HighContrast theme it looks like this:
-[[in_tray.png|alt=Running in the tray with HighContrast theme]]
+[[in_tray.png|alt=Running in the tray with HighContrast theme]] (or with volume level enabled)
+[[in_tray_meter.png|alt=Running in the tray with HighContrast theme and volume level]]
 
 
 PNMixer currently supports ALSA and Pulse audio.  It is written in C, depends only on GTK+, and does not require Gnome.
@@ -16,6 +17,7 @@ PNMixer is a fork of [OBMixer](http://jpegserv.com/?page_id=282) with a number o
 - Continuous volume adjustment when dragging the slider (not just when you let go)
 - Use system icon theme for icons and use mute/low/medium/high
   volume icons
+- Draw a volume level onto system tray icon (added in version 0.4)
 - Configurable middle click action (default is mute/unmute)
 - Preferences for:
 	- volume text display
@@ -23,10 +25,15 @@ PNMixer is a fork of [OBMixer](http://jpegserv.com/?page_id=282) with a number o
 	- icon theme
 	- amount to adjust per scroll
 	- middle click action
+	- drawing of volume level on tray icon
 
-Latest version is [here](https://github.com/downloads/nicklan/pnmixer/pnmixer-0.3.tar.gz)
+Latest version is [here](https://github.com/downloads/nicklan/pnmixer/pnmixer-0.4.tar.gz)
 
-This version has the following new features/fixes:
+This version adds the following (as well as fixing a number of bugs):
+- Draw a volume level onto system tray icon
+- A French translation
+
+The previous version has the following new features/fixes:
 
 - Selecting which ALSA device and channel to use
 - If the volume is changed by another program, PNMixer notices and updates its display
@@ -39,8 +46,11 @@ There is also an [AUR Package](http://aur.archlinux.org/packages.php?ID=48899) f
 Screenshots
 ===========
 ***
-[[in_tray.png|alt=Running in the tray with HighContrast theme]]  
+[[in_tray.png|alt=Running in the tray with HighContrast theme]]
 Running in the tray with HighContrast theme.
+***
+[[in_tray_meter.png|alt=Running in the tray with HighContrast theme and volume level enabled]]
+Running in the tray with HighContrast theme with volume level enabled.
 ***
 [[popup.png|alt=Left click popup]]  
 Left clicking the icon brings up the master volume control.  A full mixer is launched by clicking 'Volume Control'.
