@@ -7,7 +7,7 @@ PNMixer is system tray sound mixer.  Running with the HighContrast theme it look
 
 PNMixer currently supports ALSA and Pulse audio.  It is written in C, depends only on GTK+, and does not require Gnome.
 
-PNMixer integrates nicely into desktop environments that don't have a panel and therefore can't run a mixer applet. In particular it's been used quite a lot with tint2.
+PNMixer integrates nicely into desktop environments that don't have a panel and therefore can't run a mixer applet. In particular it's been used quite a lot with fbpanel and tint2.
 
 PNMixer is a fork of [OBMixer](http://jpegserv.com/?page_id=282) with a number of additions.  These include:
 
