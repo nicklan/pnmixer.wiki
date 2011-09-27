@@ -30,6 +30,7 @@ PNMixer is a fork of [OBMixer](http://jpegserv.com/?page_id=282) with a number o
 Latest version is [here](https://github.com/downloads/nicklan/pnmixer/pnmixer-0.4.tar.gz)
 
 This version adds the following (as well as fixing a number of bugs):
+
 - Draw a volume level onto system tray icon
 - A French translation
 
