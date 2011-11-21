@@ -54,18 +54,23 @@ There is an [AUR Package](http://aur.archlinux.org/packages.php?ID=48899) for Ar
 Screenshots
 ===========
 ***
+Running in the tray with HighContrast theme:  
 [[in_tray.png|alt=Running in the tray with HighContrast theme]]
-Running in the tray with HighContrast theme.
+
 ***
+Running in the tray with HighContrast theme with volume level enabled:  
 [[in_tray_meter.png|alt=Running in the tray with HighContrast theme and volume level enabled]]
-Running in the tray with HighContrast theme with volume level enabled.
+
 ***
-[[popup.png|alt=Left click popup]]  
-Left clicking the icon brings up the master volume control.  A full mixer is launched by clicking 'Volume Control'.
+Left clicking the icon brings up the master volume control.  A full mixer is launched by clicking 'Volume Control':  
+[[popup.png|alt=Left click popup]]
+
 ***
-The various preferences tabs.
-[[view_prefs.png|alt=View Preferences]] [[device_prefs.png|alt=Device Preferences]] [[behavior_prefs.png|alt=Behavior Preferences]] [[hk_prefs.png|alt=HotKey Preferences]]
+The various preferences tabs:  
+[[view_prefs.png|alt=View Preferences]]&nbsp;&nbsp;&nbsp;[[device_prefs.png|alt=Device Preferences]] [[behavior_prefs.png|alt=Behavior Preferences]]&nbsp;&nbsp;&nbsp;[[hk_prefs.png|alt=HotKey Preferences]]
+
 ***
-[[sethk.png|alt=Setting a new HotKey]] 
-Defining a new HotKey command
+Defining a new HotKey command:  
+[[sethk.png|alt=Setting a new HotKey]]
+
 ***
