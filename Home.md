@@ -13,6 +13,8 @@ PNMixer is a fork of [OBMixer](http://jpegserv.com/?page_id=282) with a number o
 
 - Volume adjustment with the scroll wheel
 - Select which ALSA device and channel to use (added in version 0.3)
+- Detect disconnect from sound system and re-connect if requested (added in version 0.5)
+- Bind and use HotKeys for volume control (added in version 0.5)
 - Textual display of volume level in popup window
 - Continuous volume adjustment when dragging the slider (not just when you let go)
 - Use system icon theme for icons and use mute/low/medium/high
@@ -27,22 +29,27 @@ PNMixer is a fork of [OBMixer](http://jpegserv.com/?page_id=282) with a number o
 	- middle click action
 	- drawing of volume level on tray icon
 
-Latest version is [here](https://github.com/downloads/nicklan/pnmixer/pnmixer-0.4.tar.gz)
+Latest version is [here](https://github.com/downloads/nicklan/pnmixer/pnmixer-0.5.tar.gz)
 
 This version adds the following (as well as fixing a number of bugs):
 
-- Draw a volume level onto system tray icon
-- A French translation
+- Detect disconnect from sound system and re-connect if requested
+- Tabbed preferences for better organization
+- Bind and use HotKeys for volume control
+	- Can be set for volume up/down/mute
+	- Simple gui for setting hotkeys
 
 The previous version has the following new features/fixes:
 
+- Draw a volume level onto system tray icon
+- A French translation
 - Selecting which ALSA device and channel to use
 - If the volume is changed by another program, PNMixer notices and updates its display
 - Volume is now adjusted properly for cards/channels that have fewer than 100 volume increments.  In this case each mouse scroll might adjust a bit more or less than the set mouse scroll step.
 - Translations are now supported.
 - A German translation is included.  If you want to contribute a translation, please contact me.
 
-There is also an [AUR Package](http://aur.archlinux.org/packages.php?ID=48899) for Arch
+There is an [AUR Package](http://aur.archlinux.org/packages.php?ID=48899) for Arch.  The git version can be installed from the AUR as well, using [this package](https://aur.archlinux.org/packages.php?ID=52799).
 
 Screenshots
 ===========
@@ -56,6 +63,6 @@ Running in the tray with HighContrast theme with volume level enabled.
 [[popup.png|alt=Left click popup]]  
 Left clicking the icon brings up the master volume control.  A full mixer is launched by clicking 'Volume Control'.
 ***
-[[prefs.png|alt=Preferences window]]  
-The preferences window
+[[view_prefs.png|alt=View Preferences]] [[dev_prefs.png|alt=Device Preferences]] [[behavior_prefs.png|alt=Behavior Preferences]] [[hk_prefs.png|alt=HotKey Preferences]] [[sethk.png|alt=Setting a new HotKey]] 
+Various preferences tabs
 ***
