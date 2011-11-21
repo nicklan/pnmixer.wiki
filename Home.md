@@ -63,6 +63,9 @@ Running in the tray with HighContrast theme with volume level enabled.
 [[popup.png|alt=Left click popup]]  
 Left clicking the icon brings up the master volume control.  A full mixer is launched by clicking 'Volume Control'.
 ***
-[[view_prefs.png|alt=View Preferences]] [[device_prefs.png|alt=Device Preferences]] [[behavior_prefs.png|alt=Behavior Preferences]] [[hk_prefs.png|alt=HotKey Preferences]] [[sethk.png|alt=Setting a new HotKey]] 
-Various preferences tabs
+The various preferences tabs.
+[[view_prefs.png|alt=View Preferences]] [[device_prefs.png|alt=Device Preferences]] [[behavior_prefs.png|alt=Behavior Preferences]] [[hk_prefs.png|alt=HotKey Preferences]]
+***
+[[sethk.png|alt=Setting a new HotKey]] 
+Defining a new HotKey command
 ***
