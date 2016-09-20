@@ -3,8 +3,6 @@ PNMixer
 
 PNMixer is a simple mixer application designed to run in your system tray.
 
-There is an [AUR Package](http://aur.archlinux.org/packages.php?ID=48899) for Arch.  The git version can be installed from the AUR as well, using [this package](https://aur.archlinux.org/packages.php?ID=52799).
-
 Screenshots v0.7
 ================
 
