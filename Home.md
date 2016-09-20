@@ -51,6 +51,11 @@ The previous version has the following new features/fixes:
 
 There is an [AUR Package](http://aur.archlinux.org/packages.php?ID=48899) for Arch.  The git version can be installed from the AUR as well, using [this package](https://aur.archlinux.org/packages.php?ID=52799).
 
+Screenshots v0.7
+================
+
+
+
 Screenshots
 ===========
 ***
