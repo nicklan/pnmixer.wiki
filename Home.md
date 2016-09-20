@@ -54,10 +54,27 @@ There is an [AUR Package](http://aur.archlinux.org/packages.php?ID=48899) for Ar
 Screenshots v0.7
 ================
 
+GTk+3 version, Tint2 panel, Adwaita widgets, Vibrancy icon theme.
+
+***
+
+First screenshot shows PNMixer official icon, while others show the theme volume icon.
+
+[[0.7/icon.png|alt=PNMixer Systray Icon]]&nbsp;&nbsp;&nbsp;[[0.7/menu.png|alt=PNMixer Menu]]&nbsp;&nbsp;&nbsp;[[0.7/tooltip.png|alt=PNMixer Tooltip]]&nbsp;&nbsp;&nbsp;[[0.7/volume-popup.png|alt=PNMixer Volume Popup]]
+
+***
+
+The preference dialog.
+
+[[0.7/prefs-device.png|alt=PNMixer Prefs Device]]&nbsp;&nbsp;&nbsp;[[0.7/prefs-view.png|alt=PNMixer Prefs View]]
+[[0.7/prefs-behavior.png|alt=PNMixer Prefs Behavior]]&nbsp;&nbsp;&nbsp;[[0.7/prefs-hotkeys.png|alt=PNMixer Prefs Hotkeys]]
+[[0.7/prefs-noti.png|alt=PNMixer Prefs Notifications]]
 
 
-Screenshots
-===========
+
+
+Screenshots (older versions)
+============================
 ***
 Running in the tray with HighContrast theme:  
 [[in_tray.png|alt=Running in the tray with HighContrast theme]]
